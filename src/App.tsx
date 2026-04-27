@@ -25,7 +25,7 @@ function App() {
       return;
     }
 
-    const body: Record<string, string> = { name, cpf };
+    const body: Record<string, string> = { name, cpf: cpf.replace(/\D/g, '') };
     if (referralCode.trim()) {
       body.referralCode = referralCode;
     }
